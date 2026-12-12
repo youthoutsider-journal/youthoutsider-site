@@ -90,7 +90,7 @@ function layout({ title, description, active, body, ogImage }) {
 ${NAV.map(([href, label]) => `  <a href="${href}"${href === active ? ' aria-current="page"' : ''}>${label}</a>`).join('\n')}
   <span class="pt-sub"><a href="/us-politics/">U.S. Politics</a><a href="/international-relations/">International Relations</a><a href="/op-eds/">Op-Eds</a></span>
 </div></nav>
-<div class="pt-launch"><div class="wrap"><span class="pt-lt">Now launching</span><p>Youth Outsider is just getting started. Our first stories are out, and we're building our founding newsroom.</p><a href="/join/">Be a founding member →</a></div></div>
+<div class="pt-launch"><div class="wrap"><span class="pt-lt">Now launching</span><p>Youth Outsider is just getting started. Apply now to be a leader, editor, writer, or more.</p><a class="pt-apply" href="/join/">Apply NOW!</a></div></div>
 <main><section class="page"><div class="wrap">
 ${body}
 </div></section></main>

@@ -487,3 +487,13 @@ footer{background:var(--neutral-dark)}
 @media (max-width:860px){.pt-apply{order:2}.pt-brand{order:1}.pt-brand span{font-size:1.45rem}.pt-brand img{width:36px;height:36px}.pt-brand{gap:10px}.pt-mast .wrap{gap:10px 12px;padding-block:14px}}
 @media (max-width:560px){.pt-util .wrap span:last-child{display:none}}
 @media (max-width:480px){.pt-apply{display:none}}
+
+/* Launch bar: high-visibility recruiting strip (Dec 12, 2026) */
+.pt-launch{background:#2A3F7E;border-bottom:0;color:#fff}
+.pt-launch .wrap{justify-content:center;gap:10px 18px;padding-block:14px;text-align:center}
+.pt-launch .pt-lt{background:#fff;color:#2A3F7E;font-size:.74rem;padding:6px 10px}
+.pt-launch p{font:700 1.05rem/1.4 var(--f-sans);color:#fff}
+.pt-launch a.pt-apply{font:800 .95rem/1 var(--f-sans);letter-spacing:.02em;color:#2A3F7E;background:#fff;padding:10px 18px;border-radius:999px;box-shadow:0 2px 0 rgba(0,0,0,.25);transition:transform .15s ease,background .15s ease}
+.pt-launch a.pt-apply:hover{background:#FFD7D3;transform:translateY(-1px)}
+.pt-launch a.pt-apply{display:inline-block!important}
+@media (max-width:640px){.pt-launch p{font-size:.95rem}.pt-launch a.pt-apply{margin:0 auto}}
